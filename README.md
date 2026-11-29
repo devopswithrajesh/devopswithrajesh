@@ -1,4 +1,4 @@
-# Hi, I am Rajesh 👋
+# Hi, I am Rajesh
 
 I am a DevOps engineer, and I run the YouTube channel **[DevOps with Rajesh](https://www.youtube.com/@DevOpswithRajesh)**.
 I explain Kubernetes and real-world DevOps in simple Tamil and English, using real stories and live demos.

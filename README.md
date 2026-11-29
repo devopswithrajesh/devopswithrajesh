@@ -20,4 +20,5 @@ Every long video adds a new feature, and every video comes with easy learning no
 ## Follow along
 
 - YouTube: [@DevOpswithRajesh](https://www.youtube.com/@DevOpswithRajesh)
+- Instagram: [@devopswithrajesh](https://www.instagram.com/devopswithrajesh)
 - Learning notes and code: [knackup-app/knackup](https://github.com/knackup-app/knackup)
